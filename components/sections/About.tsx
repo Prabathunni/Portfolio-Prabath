@@ -43,7 +43,7 @@ export default function About() {
             Express, Python, or Go on the backend, usually with PostgreSQL behind it.
           </p>
           <p>
-            I&apos;ve set up CI/CD with Azure Pipelines, <Mark>deployed</Mark> on Cloudflare, and
+            I&apos;ve set up CI/CD with GitHub Actions and Azure DevOps, <Mark>deployed</Mark> on Fly.io and Cloudflare, and
             containerized services with Docker. I use AI tools to move faster too, but I
             don&apos;t ship whatever they output. Everything still gets <Mark>reviewed</Mark> against the
             same fundamentals I&apos;d hold any code to.
