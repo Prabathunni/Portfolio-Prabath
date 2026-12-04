@@ -25,26 +25,46 @@ export type ExperienceRole = {
 
 // The month this list was last updated. The server render and the first browser render treat it as
 // "now" so they match; the real current month replaces it right after the page loads.
-export const EXPERIENCE_AS_OF = "2026-10";
+export const EXPERIENCE_AS_OF = "2026-12";
 
 // Newest first.
 export const experience: ExperienceRole[] = [
   {
     id: "skookum",
-    title: "Software Development Engineer",
-    company: "SkookumInfotech LLP",
+    // \u00a0 is a non-breaking space, so the "I" never wraps onto a line of its own.
+    title: "Software Development Engineer\u00a0I",
+    company: "Skookum Infotech LLP",
     start: "2026-05",
     end: null,
     location: "Remote",
-    summary: "I own the frontend of Stone Suite, a product in development, and connect it to the backend.",
-    teaser: { label: "Product", text: "Stone Suite (in development)" },
+    summary:
+      "I build Stone Suite, a multi-tenant CRM/ERP for stone fabricators, owning features end to end from the UI and APIs to the database, security, and deployment.",
+    teaser: { label: "Built", text: "AI report builder · QuickBooks, HubSpot & Salesforce sync · 2D/3D Design Studio" },
+    // Strongest first: most readers only take in the top few.
     highlights: [
-      "Own the Stone Suite frontend end to end, from UI design to backend integration",
-      "Added sign-in with Microsoft and Okta, and set up AWS",
-      "Handle deployments with Azure Pipelines, fix bugs, and integrate APIs",
-      "Take part in code reviews",
+      "Built an AI report builder that turns a plain-English request into a working report. The model never writes SQL or sees customer data, and every result respects the user's permissions",
+      "Integrated QuickBooks, HubSpot, and Salesforce with two-way sync, using OAuth 2.0, encrypted tokens, and automatic background updates",
+      "Created the Design Studio, an in-browser countertop editor with a 3D view, undo/redo, version history, and PDF export, so fabricators can draft jobs without separate CAD software",
+      "Strengthened security with two-step login, Microsoft and Okta single sign-on, role-based access, and a scanner that flags duplicate bills, self-approvals, and unbalanced journals",
+      "Implemented inventory allocation with stock reservation, backorders, and draft purchase orders for shortages, safe against double-booking when orders land at the same time",
+      "Delivered sales and purchasing workflows, from orders and invoicing to vendor bills and payments, with configurable approval chains",
+      "Deployed on Fly.io and Cloudflare Pages through GitHub Actions and Azure DevOps, with hourly health checks and email alerts",
     ],
-    tech: ["React", "Next.js", "TypeScript", "Node.js", "Go", "Docker", "Azure Pipelines", "AWS", "Claude Code"],
+    tech: [
+      "Go",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Three.js",
+      "Next.js",
+      "Node.js",
+      "Docker",
+      "Fly.io",
+      "Cloudflare Pages",
+      "GitHub Actions",
+      "Azure DevOps",
+      "Claude Code",
+    ],
   },
   {
     id: "bytelock",
@@ -54,7 +74,7 @@ export const experience: ExperienceRole[] = [
     end: "2026-04",
     location: "Remote",
     summary:
-      "I worked across three of the company's products, building access control, payments, email, and a desktop app.",
+      "I joined as an intern and was promoted to full-time, working across three live SaaS products on access control, payments, email, and a desktop app.",
     teaser: { label: "Products", text: "aQuafleet360 · JobConnect · RecruiterHub" },
     products: [
       {
@@ -64,7 +84,8 @@ export const experience: ExperienceRole[] = [
         highlights: [
           "Implemented role-based access control (RBAC), so each user only sees and does what their role allows",
           "Built the Electron desktop app from scratch and made it work on ships with poor internet",
-          "Integrated Authorize.net payments and the Haraka SMTP email server",
+          "Integrated Authorize.net payments and automated setup, so each paying company gets its own database",
+          "Set up the Haraka SMTP email server",
         ],
       },
       {

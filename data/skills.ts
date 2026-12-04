@@ -1,6 +1,7 @@
 import {
   siBootstrap,
   siClaude,
+  siDocker,
   siEjs,
   siExpress,
   siGit,
@@ -13,6 +14,7 @@ import {
   siNextdotjs,
   siNodedotjs,
   siNpm,
+  siPostgresql,
   siPython,
   siReact,
   siTailwindcss,
@@ -58,6 +60,7 @@ export const skillRings: SkillRing[] = [
       { name: "Express.js", icon: { path: siExpress.path } },
       { name: "EJS", icon: { path: siEjs.path } },
       { name: "MongoDB", icon: { path: siMongodb.path } },
+      { name: "PostgreSQL", icon: { path: siPostgresql.path } },
     ],
   },
   {
@@ -65,6 +68,7 @@ export const skillRings: SkillRing[] = [
     skills: [
       { name: "Python", icon: { path: siPython.path } },
       { name: "Go", icon: { path: siGo.path } },
+      { name: "Docker", icon: { path: siDocker.path } },
       { name: "Git", icon: { path: siGit.path } },
       { name: "GitHub", icon: { path: siGithub.path } },
       { name: "npm", icon: { path: siNpm.path } },
