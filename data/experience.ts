@@ -39,15 +39,15 @@ export const experience: ExperienceRole[] = [
     location: "Remote",
     summary:
       "I build Stone Suite, a multi-tenant CRM/ERP for stone fabricators, owning features end to end from the UI and APIs to the database, security, and deployment.",
-    teaser: { label: "Built", text: "AI report builder · QuickBooks, HubSpot & Salesforce sync · 2D/3D Design Studio" },
+    teaser: { label: "Built", text: "AI report builder · 6 integrations incl. Stripe & Square payments · 2D/3D Design Studio" },
     // Strongest first: most readers only take in the top few.
     highlights: [
       "Built an AI report builder that turns a plain-English request into a working report. The model never writes SQL or sees customer data, and every result respects the user's permissions",
-      "Integrated QuickBooks, HubSpot, and Salesforce with two-way sync, using OAuth 2.0, encrypted tokens, and automatic background updates",
+      "Built six integrations (QuickBooks, HubSpot, Salesforce, Ramp, Stripe, and Square) with OAuth 2.0, encrypted tokens, verified webhooks, and two-way background sync, so customers can pay invoices online and they mark themselves paid",
       "Created the Design Studio, an in-browser countertop editor with a 3D view, undo/redo, version history, and PDF export, so fabricators can draft jobs without separate CAD software",
       "Strengthened security with two-step login, Microsoft and Okta single sign-on, role-based access, and a scanner that flags duplicate bills, self-approvals, and unbalanced journals",
       "Implemented inventory allocation with stock reservation, backorders, and draft purchase orders for shortages, safe against double-booking when orders land at the same time",
-      "Delivered sales and purchasing workflows, from orders and invoicing to vendor bills and payments, with configurable approval chains",
+      "Delivered sales and purchasing workflows with configurable approval chains, a reporting suite from sales and CRM to Profit & Loss, and a Communication tab that files incoming emails and attachments onto the matching record",
       "Deployed on Fly.io and Cloudflare Pages through GitHub Actions and Azure DevOps, with hourly health checks and email alerts",
     ],
     tech: [
@@ -56,6 +56,10 @@ export const experience: ExperienceRole[] = [
       "TypeScript",
       "PostgreSQL",
       "Three.js",
+      "Stripe",
+      "Square",
+      "Webhooks",
+      "SAML/SSO",
       "Next.js",
       "Node.js",
       "Docker",
