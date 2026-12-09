@@ -78,18 +78,20 @@ export const experience: ExperienceRole[] = [
     end: "2026-04",
     location: "Remote",
     summary:
-      "I joined as an intern and was promoted to full-time, working across three live SaaS products on access control, payments, email, and a desktop app.",
-    teaser: { label: "Products", text: "aQuafleet360 · JobConnect · RecruiterHub" },
+      "I joined as an intern and was promoted to full-time, working across two live SaaS products on access control, payments, recruiting, email, and a desktop app.",
+    teaser: { label: "Products", text: "aQuafleet360 · JobConnect" },
     products: [
       {
         name: "aQuafleet360",
         url: "https://aquafleet360.com",
         about: "Fleet platform used on ships",
         highlights: [
-          "Implemented role-based access control (RBAC), so each user only sees and does what their role allows",
-          "Built the Electron desktop app from scratch and made it work on ships with poor internet",
+          "Built the Electron desktop app from scratch. It works offline on ships, syncs when the connection returns, and updates itself by downloading only what changed",
+          "Implemented role-based access tied to the modules each company buys, so permission changes apply right away without a page refresh",
           "Integrated Authorize.net payments and automated setup, so each paying company gets its own database",
-          "Set up the Haraka SMTP email server",
+          "Built the supplier portal with quote requests (taxes, duties, side-by-side comparison, PDF export), inventory tracking, and Excel bulk import",
+          "Added a form builder with approvals, in-app chat, and sales opportunities with discount approvals",
+          "Set up the Haraka SMTP server to receive email and pass it to the backend through webhooks",
         ],
       },
       {
@@ -98,18 +100,9 @@ export const experience: ExperienceRole[] = [
         about: "Job search and hiring platform with smart matching",
         highlights: [
           "Integrated Authorize.net payments and built the subscription system",
-          "Fetched matching candidates for each job through APIs",
-          "Integrated Haraka SMTP email, maintained Python scripts, and fixed bugs",
-        ],
-      },
-      {
-        name: "RecruiterHub",
-        url: "https://recruiterhub.ai",
-        about: "AI-powered recruiting platform",
-        highlights: [
-          "Implemented most of the recruiter module",
-          "Integrated resume-based candidate matching and candidate sourcing",
-          "Built team configuration for recruiting companies, plus Python scripts and API integrations",
+          "Built most of the recruiter dashboard and talent pool, sourcing outside candidates through People Data Labs and then ContactOut",
+          "Let recruiters set their own matching weights and connected them to the Python matching service",
+          "Delivered recruiter team invites, company profiles, shortlisting, application tracking, and a recruiter inbox",
         ],
       },
     ],
@@ -122,6 +115,9 @@ export const experience: ExperienceRole[] = [
       "Electron",
       "PostgreSQL",
       "CouchDB",
+      "PouchDB",
+      "Authorize.net",
+      "Haraka",
       "Docker",
       "Python",
       "Adminer",
