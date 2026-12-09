@@ -51,14 +51,18 @@ function Product({ product, first }: { product: ExperienceProduct; first: boolea
   return (
     <div className={first ? "" : "mt-4 border-t border-dashed border-line/40 pt-4"}>
       <h4 className="font-medium">
-        <a
-          href={product.url}
-          target="_blank"
-          rel="noreferrer"
-          className="border-b border-ink text-base"
-        >
-          {product.name} ↗
-        </a>
+        {product.url ? (
+          <a
+            href={product.url}
+            target="_blank"
+            rel="noreferrer"
+            className="border-b border-ink text-base"
+          >
+            {product.name} ↗
+          </a>
+        ) : (
+          <span className="text-base">{product.name}</span>
+        )}
       </h4>
       <p className="mb-3 mt-1 text-[13px] text-ink/60">{product.about}</p>
       <BulletList items={product.highlights} />
